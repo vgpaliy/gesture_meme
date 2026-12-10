@@ -1,11 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Gesture</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+  <main class="container">
+    <h1>Meme Gesture</h1>
+
+    <div class="stage">
+      <!-- Izquierda: Cámara -->
+      <div class="panel camera-box">
+        <video id="webcam" autoplay playsinline></video>
+      </div>
+
+      <!-- Derecha: Imagen / Meme -->
+      <div class="panel meme-box" id="meme-box">
+        <span class="placeholder-text">Esperando gesto...</span>
+        <img id="meme-img" src="" alt="Meme detectado" hidden>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="btn-camara">Encender cámara</button>
+      <p id="status-gesto">Gesto: Ninguno</p>
+    </div>
+  </main>
+
+ <script type="module" src="app.js"></script>
 </body>
 </html>
